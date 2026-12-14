@@ -8,13 +8,14 @@
 
 ## Установка
 
-Скачайте репозиторий, распакуйте на компьютере в любую удобную папку. Подключитесь к Станции с доступом root. Пример для ADB приведён ниже.
+Скачайте релизную версию, распакуйте на компьютере в любую удобную папку. Подключитесь к Станции с доступом root. Пример для ADB приведён ниже.
 
 ```sh
-adb push ./F_ckCensor-Quasar-midi /tmp/
+adb push F_ckCensor-Quasar-auto-r2 /data/opt/fuckcensor
 adb shell
-cd /tmp/F_ckCensor-Quasar-midi
+cd /data/opt/fuckcensor
 sh ./fkc-control.sh install
+reboot
 ```
 Перезагрузите Станцию и проверьте состояние модуля.
 
